@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/web-share",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "Declarative access to the browser Web Share API.",
   "keywords": [
     "web-share",

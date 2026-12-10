@@ -1,3 +1,10 @@
+## [2.0.2](https://github.com/CoCreateJS/web-share/compare/v2.0.1...v2.0.2) (2026-12-10)
+
+
+### Bug Fixes
+
+* update CoCreate dependency ranges ([261a84c](https://github.com/CoCreateJS/web-share/commit/261a84ce59ba17a8562962ba7b6a0b8e39d1c763))
+
 ## [2.0.1](https://github.com/CoCreateJS/web-share/compare/v2.0.0...v2.0.1) (2026-12-10)
 
 
