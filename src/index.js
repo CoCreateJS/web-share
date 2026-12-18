@@ -22,7 +22,7 @@
  * For details, visit <https://CoCreateJS.com/licenses/> or contact us at sales@CoCreateJS.com.
  */
 
-import Actions from "@cocreate/actions";
+import { actions as Actions } from "@cocreate/elements";
 import { queryElements } from "@cocreate/utils";
 import Observer from "@cocreate/observer";
 
